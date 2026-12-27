@@ -1,38 +1,34 @@
 <p align="center">
-  <img src="banner.svg" alt="Zacky Raechan, full-stack engineer" width="100%">
+  <img src="banner.svg" alt="Zacky Raechan, software engineer" width="100%">
+  <img src="assets/hi.svg" alt="Hi, I'm Zacky." width="100%">
 </p>
+
+<h3 align="center">About</h3>
+
+I'm an **AI Product Engineer**: a full-stack engineer from Lombok, Indonesia, who takes AI products from idea to deployment. I work with LLM APIs, RAG, agents and evals. I'm also a final-year Informatics student at Universitas Mataram.
+
+<h3 align="center">Selected work</h3>
 
 <p align="center">
-  Full-stack engineer from Lombok, Indonesia.<br>
-  I build AI products with Next.js and TypeScript.
+  <a href="https://www.raechan.dev/projects/aikota"><img src="assets/aikota.svg" width="244" alt="AI.KOTA. City operations platform for Mataram City Government. In production."></a>
+  <a href="https://www.raechan.dev/projects/cubeno"><img src="assets/cubeno.svg" width="244" alt="Cubeno Education. Free computer science lessons in Indonesian. Public beta."></a>
+  <a href="https://github.com/zackyyr/SafeSpaceID"><img src="assets/safespace.svg" width="244" alt="SafeSpaceID. Support for survivors of online gender-based violence. 2nd place, WINIT 2025."></a>
 </p>
 
----
-
-### About
-
-I'm a final-year Informatics student at Universitas Mataram. I like taking a product from idea to deployment.
-
-### Selected work
-
-| Project | What it is |
-|---|---|
-| [**SafeSpaceID**](https://github.com/zackyyr/SafeSpaceID) | Support platform for people facing online gender-based violence. 2nd place, WINIT 2025 |
-| **AI.KOTA** | AI project for a university research team, deployed to a self-managed server |
-
-### Stack
-
-| Area | Tools |
-|---|---|
-| **Languages** | `TypeScript` `Python` |
-| **AI** | `LLM APIs` `Groq` `RAG (embeddings + vector search)` `Agents & tool calling` `Evals` `Cost & latency` |
-| **System design** | `Redis` `Caching` `Queues` `Background jobs` `Observability` `Scaling` |
-| **Backend** | `Node.js` `FastAPI` `PostgreSQL` `Prisma` `Drizzle ORM` `Better Auth` |
-| **Frontend** | `React` `Next.js` `Tailwind CSS` `Motion` `Zustand` |
-| **Tools** | `Docker` `Vercel` `Cloudflare Tunnel` `Proxmox homelab` `PostHog` `Sanity` |
-
----
+<h3 align="center">Tech stack</h3>
 
 <p align="center">
-  <a href="https://raechan.dev">raechan.dev</a> · <a href="https://www.linkedin.com/in/zackyraechan">LinkedIn</a>
+  <img src="assets/stack.svg" width="454" alt="TypeScript, Python, React, Next.js, Tailwind CSS, Motion, Zustand, Node.js, FastAPI, PostgreSQL, Redis, Prisma, Drizzle ORM, Better Auth, Groq, Docker, Vercel, Cloudflare, Proxmox, PostHog, Sanity">
 </p>
+
+<h3 align="center">Connect</h3>
+
+<p align="center">
+  <a href="https://www.raechan.dev"><img src="assets/social/website.svg" width="44" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/zackyraechan"><img src="assets/social/linkedin.svg" width="44" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/zackyraechan"><img src="assets/social/instagram.svg" width="44" alt="Instagram"></a>
+</p>
+
+<h3 align="center">Activity</h3>
+
+<img src="assets/activity.svg" width="100%" alt="Line graph of my daily GitHub contributions over the last 31 days">
