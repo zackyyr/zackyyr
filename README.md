@@ -1,19 +1,10 @@
 <p align="center">
   <img src="banner.svg" alt="Zacky Raechan, software engineer" width="100%">
-  <img src="assets/hi.svg" alt="Hi, I'm Zacky." width="100%">
 </p>
 
 <h3 align="center">About</h3>
 
 I'm an **AI Product Engineer**: a full-stack engineer from Lombok, Indonesia, who takes AI products from idea to deployment. I work with LLM APIs, RAG, agents and evals. I'm also a final-year Informatics student at Universitas Mataram.
-
-<h3 align="center">Selected work</h3>
-
-<p align="center">
-  <a href="https://www.raechan.dev/projects/aikota"><img src="assets/aikota.svg" width="244" alt="AI.KOTA. City operations platform for Mataram City Government. In production."></a>
-  <a href="https://www.raechan.dev/projects/cubeno"><img src="assets/cubeno.svg" width="244" alt="Cubeno Education. Free computer science lessons in Indonesian. Public beta."></a>
-  <a href="https://github.com/zackyyr/SafeSpaceID"><img src="assets/safespace.svg" width="244" alt="SafeSpaceID. Support for survivors of online gender-based violence. 2nd place, WINIT 2025."></a>
-</p>
 
 <h3 align="center">Tech stack</h3>
 
